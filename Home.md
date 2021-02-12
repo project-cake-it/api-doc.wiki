@@ -1,3 +1,3 @@
 Welcome to the api-doc wiki!
 
-uri
+[uri](https://github.com/project-cake-it/api-doc/wiki/URI)
