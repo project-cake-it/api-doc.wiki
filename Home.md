@@ -5,8 +5,8 @@ Welcome to the api-doc wiki!
 
 ----
 * 테스트용 API
-* [time](https://github.com/project-cake-it/api-doc/wiki/%ED%98%84%EC%9E%AC-%EC%8B%9C%EA%B0%84(%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%9A%A9-api))
-* [nickname](https://github.com/project-cake-it/api-doc/wiki/URI)
-* [get test](https://github.com/project-cake-it/api-doc/wiki/URI)
-* [post test](https://github.com/project-cake-it/api-doc/wiki/URI)
+  * [time](https://github.com/project-cake-it/api-doc/wiki/%ED%98%84%EC%9E%AC-%EC%8B%9C%EA%B0%84(%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%9A%A9-api))
+  * [nickname](https://github.com/project-cake-it/api-doc/wiki/URI)
+  * [get test](https://github.com/project-cake-it/api-doc/wiki/URI)
+  * [post test](https://github.com/project-cake-it/api-doc/wiki/URI)
 ----
