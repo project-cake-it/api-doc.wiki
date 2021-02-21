@@ -7,7 +7,7 @@
 Content-Type: application/json
 ```
 ### 응답 바디
-#### 현재 시간 조회
+#### 현재 시간 조회 성공
 ```json
 {
   "status": 200,
