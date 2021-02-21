@@ -17,4 +17,3 @@ Content-Type: application/json
   }
 }
 ```
-----
