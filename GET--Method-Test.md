@@ -28,13 +28,13 @@ Content-Type: application/json
 * /test/get/hello
 
 *   ```json
-  {
-    "status": 200,
-    "message": "SUCCESS",
-    "data": {
-      "params": "hello"
+    {
+      "status": 200,
+      "message": "SUCCESS",
+      "data": {
+        "params": "hello"
+      }
     }
-  }
     ```
 
 
