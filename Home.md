@@ -10,3 +10,6 @@ Welcome to the api-doc wiki!
   * [/test/get/{params}](https://github.com/project-cake-it/api-doc/wiki/GET--Method-Test)
   * [/test/post](https://github.com/project-cake-it/api-doc/wiki/POST-Method-Test)
 ----
+* 공지사항
+  * [/notices](https://github.com/project-cake-it/api-doc/wiki/GET--Method-Test)
+  * [/notices/{noticeId}](https://github.com/project-cake-it/api-doc/wiki/POST-Method-Test)
