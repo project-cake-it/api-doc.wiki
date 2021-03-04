@@ -12,4 +12,4 @@ Welcome to the api-doc wiki!
 ----
 * 공지사항
   * [/notices](https://github.com/project-cake-it/api-doc/wiki/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
-  * [/notices/{noticeId}](https://github.com/project-cake-it/api-doc/wiki/POST-Method-Test)
+  * [/notices/{noticeId}](https://github.com/project-cake-it/api-doc/wiki/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD-%EC%A1%B0%ED%9A%8C)
