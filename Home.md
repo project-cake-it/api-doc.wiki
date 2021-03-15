@@ -5,7 +5,7 @@ Welcome to the api-doc wiki!
 * [양식](https://github.com/bghgu/SOPT-23-Server/wiki/%ED%9A%8C%EC%9B%90%EC%A1%B0%ED%9A%8C)
 ----
 
-- ### `소셜 로그인`
+### `소셜 로그인`
 
 - [카카오 로그인](https://github.com/project-cake-it/api-doc/wiki/%EC%B9%B4%EC%B9%B4%EC%98%A4-%EB%A1%9C%EA%B7%B8%EC%9D%B8)
 
