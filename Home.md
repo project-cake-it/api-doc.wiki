@@ -1,5 +1,7 @@
 Welcome to the api-doc wiki!
 
+* [URI](URI)
+
 * 로그인
   * [카카오 로그인](카카오로그인)
   * [네이버 로그인](네이버로그인)
