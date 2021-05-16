@@ -3,9 +3,7 @@ Welcome to the api-doc wiki!
 * [URI](URI)
 
 * 로그인
-  * [카카오 로그인](카카오로그인)
-  * [네이버 로그인](네이버로그인)
-  * [구글 로그인](구글로그인)
+  * [소셜 로그인](https://github.com/project-cake-it/api-doc/wiki/%EC%86%8C%EC%85%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8(%EC%B9%B4%EC%B9%B4%EC%98%A4,-%EB%84%A4%EC%9D%B4%EB%B2%84,-%EA%B5%AC%EA%B8%80,-%EC%95%A0%ED%94%8C))
 
 * 디자인
   * [디자인 조회](디자인조회)
