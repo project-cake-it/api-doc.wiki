@@ -11,7 +11,7 @@ Welcome to the api-doc wiki!
 
 * 가게
   * [가게 조회(개발중)](가게조회)
-  * [가게 리스트 조회(개발중)]
+  * [가게 리스트 조회](https://github.com/project-cake-it/api-doc/wiki/%EA%B0%80%EA%B2%8C-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
 
 * 찜
   * [찜 가게 조회(테스트중)](찜가게조회)
