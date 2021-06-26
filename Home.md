@@ -16,12 +16,12 @@ eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJjYWtlLWl0IiwiZXhwIjoxNjI2ODM5ODc
   * [가게 조회](가게조회)
   * [가게 리스트 조회](https://github.com/project-cake-it/api-doc/wiki/%EA%B0%80%EA%B2%8C-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
 
-* 찜 가게 (api 문서 작성중)
+* 찜 가게
   * [찜 가게 조회](찜가게조회)
   * [찜 가게](찜가게)
   * [찜 가게 해제](찜가게해제)
 
-* 찜 디자인 (api 문서 작성중)
+* 찜 디자인
   * [찜 디자인 조회](찜디자인조회)
   * [찜 디자인](찜디자인)
   * [찜 디자인 해제](찜디자인해제)
