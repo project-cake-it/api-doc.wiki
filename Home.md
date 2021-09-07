@@ -1,8 +1,5 @@
 Welcome to the api-doc wiki!
 
-1번 유저 jwt
-eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJjYWtlLWl0IiwiZXhwIjoxNjI2ODM5ODcwLCJ1c2VySWQiOjF9.kd0FIQolrK6MgUU08GS30B4uwzfZfLQJVGtcT6IXLv8
-
 * [URI](URI)
 
 * 로그인
